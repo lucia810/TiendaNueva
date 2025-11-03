@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="TiendaNueva.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:TiendaNueva"
+    Title="TiendaNueva">
+
+    <ShellContent Title="Bienvenida" ContentTemplate="{DataTemplate local:BienvenidaPage}" />
+    <ShellContent Title="Altas" ContentTemplate="{DataTemplate local:AltasPage}" />
+    <ShellContent Title="Consulta Lista" ContentTemplate="{DataTemplate local:ConsultaListaPage}" />
+    <ShellContent Title="Consulta Individual" ContentTemplate="{DataTemplate local:ConsultaIndividualPage}" />
+    <ShellContent Title="Reseñas" ContentTemplate="{DataTemplate local:ReseñasPage}" />
+</Shell>

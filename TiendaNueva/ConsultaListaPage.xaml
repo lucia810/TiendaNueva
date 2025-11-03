@@ -1,0 +1,76 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TiendaNueva.ConsultaListaPage"
+             Title="Consulta de Clientes"
+             BackgroundColor="#1e1e2f">
+
+    <StackLayout Padding="20" Spacing="20">
+
+        <!-- 🎯 Filtro por ciudad -->
+        <Label Text="Seleccione una ciudad:"
+               FontAttributes="Bold"
+               TextColor="White"
+               FontSize="16"/>
+        <Picker x:Name="CiudadPicker"
+                SelectedIndexChanged="CiudadPicker_SelectedIndexChanged"
+                BackgroundColor="#2e2e3e"
+                TextColor="White"
+                TitleColor="#aaa"
+                FontSize="14"
+                HeightRequest="45"/>
+
+        <!-- 🌟 Filtro por VIP -->
+        <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+            <Label Text="Solo VIP:"
+                   FontAttributes="Bold"
+                   TextColor="White"
+                   FontSize="16"/>
+            <Switch x:Name="VipSwitch"
+                    Toggled="VipSwitch_Toggled"
+                    OnColor="#6c63ff"/>
+        </HorizontalStackLayout>
+
+        <!-- 👥 Lista de clientes con scroll nativo -->
+        <CollectionView x:Name="ClientesView"
+                        VerticalOptions="FillAndExpand"
+                        BackgroundColor="Transparent">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame BackgroundColor="#2a2a3a"
+                           BorderColor="#6c63ff"
+                           CornerRadius="15"
+                           Margin="5"
+                           Padding="15"
+                           HasShadow="True">
+
+                        <StackLayout Spacing="6">
+                            <Label Text="{Binding NombreCompleto}"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   TextColor="#6c63ff"/>
+
+                            <Label Text="{Binding Ciudad}"
+                                   FontSize="14"
+                                   TextColor="White"/>
+
+                            <Label Text="{Binding Correo}"
+                                   FontSize="14"
+                                   TextColor="#ccc"/>
+
+                            <Label Text="{Binding Comentarios}"
+                                   FontSize="13"
+                                   TextColor="#aaa"
+                                   LineBreakMode="WordWrap"/>
+
+                            <Label Text="{Binding EsVIP, StringFormat='VIP: {0}'}"
+                                   FontSize="13"
+                                   TextColor="#FFD700"
+                                   FontAttributes="Italic"/>
+                        </StackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </StackLayout>
+</ContentPage>

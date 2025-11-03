@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TiendaNueva.BienvenidaPage"
+             BackgroundColor="Black">
+
+    <Grid>
+        <!-- 🖼️ Imagen a pantalla completa -->
+        <Image Source="shein.jpg"
+               Aspect="AspectFill"
+               HorizontalOptions="FillAndExpand"
+               VerticalOptions="FillAndExpand"/>
+
+        <!-- ⏰ Reloj en la esquina inferior izquierda -->
+        <Label x:Name="RelojLabel"
+               FontSize="16"
+               TextColor="Black"
+               HorizontalOptions="Start"
+               VerticalOptions="End"
+               Margin="15"/>
+    </Grid>
+</ContentPage>

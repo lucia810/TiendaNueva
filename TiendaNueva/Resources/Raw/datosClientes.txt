@@ -1,0 +1,20 @@
+Luis#Fernandez Alcaraz#Madrid#lfa@pmail.com#Elegante#True
+Maria#Huerta Perines#Ceuta#mhp@yaju.es#Simpatica y alta#False
+Bermudo#Kilom Poope#Madrid#bkp@reko.ism#muy joven#True
+Lucia#Soler Martinez#Valencia#lucia.sm@correomail.com#Muy amable y creativa#True
+Jorge#Ramirez Soto#Barcelona#jorge.rs@correo.es#Cliente frecuente#False
+Elena#Gomez Ruiz#Sevilla#elena.gr@correo.com#Le encanta la moda#True
+Carlos#Navarro Diaz#Bilbao#carlos.nd@correo.net#Siempre puntual#False
+Ana#Lopez Cano#Granada#ana.lc@correo.org#Muy simpatica#True
+Raul#Torres Vega#Zaragoza#raul.tv@correo.es#Le gusta el diseno#False
+Isabel#Moreno Gil#Malaga#isabel.mg@correo.com#Cliente VIP desde 2020#True
+David#Martinez Leon#Toledo#david.ml@correo.es#Muy detallista#False
+Sofia#Castro Ramos#Alicante#sofia.cr@correo.com#Fan de la tecnologia#True
+Hugo#Perez Molina#Murcia#hugo.pm@correo.es#Siempre recomienda la tienda#True
+Clara#Jimenez Bravo#Santander#clara.jb@correo.org#Muy educada#False
+Pablo#Sanchez Torres#Valladolid#pablo.st@correo.net#Cliente nuevo#False
+Nerea#Dominguez Lara#Pamplona#nerea.dl@correo.com#Le encanta el trato recibido#True
+Ivan#Garcia Romero#Cadiz#ivan.gr@correo.es#Muy joven y entusiasta#True
+Laura#Alcaraz Nunez#Almeria#laura.an@correo.org#Siempre sonriente#False
+Tomas#Reyes Pardo#Logrono#tomas.rp@correo.com#Cliente fiel desde 2018#True
+Marta#Vidal Ortega#Huesca#marta.vo@correo.net#Muy agradecida#True

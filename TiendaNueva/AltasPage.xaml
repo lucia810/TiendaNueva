@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TiendaNueva.AltasPage"
+             Title="Altas de Clientes"
+             BackgroundColor="#1e1e2f">
+
+    <Grid ColumnDefinitions="2*,3*" RowDefinitions="Auto,*">
+
+        <!-- 🎮 Botones de acción -->
+        <HorizontalStackLayout Grid.ColumnSpan="2" Padding="10" Spacing="15">
+            <Button Text="Añadir"
+                    Clicked="OnAñadirClicked"
+                    BackgroundColor="#6c63ff"
+                    TextColor="White"
+                    CornerRadius="10"/>
+            <Button Text="Modificar"
+                    Clicked="OnModificarClicked"
+                    BackgroundColor="#444"
+                    TextColor="White"
+                    CornerRadius="10"/>
+            <Button Text="Borrar"
+                    Clicked="OnBorrarClicked"
+                    BackgroundColor="#aa2e2e"
+                    TextColor="White"
+                    CornerRadius="10"/>
+            <Button Text="Limpiar"
+                    Clicked="OnLimpiarClicked"
+                    BackgroundColor="#2e2e3e"
+                    TextColor="White"
+                    CornerRadius="10"/>
+        </HorizontalStackLayout>
+
+        <!-- 👥 Lista de clientes -->
+        <CollectionView x:Name="ClientesListView"
+                        Grid.Column="0" Grid.Row="1"
+                        SelectionMode="Single"
+                        SelectionChanged="OnClienteSeleccionado"
+                        BackgroundColor="Transparent">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame BackgroundColor="#2a2a3a"
+                           BorderColor="#6c63ff"
+                           CornerRadius="15"
+                           Margin="5"
+                           Padding="10"
+                           HasShadow="True">
+                        <StackLayout>
+                            <Label Text="{Binding NombreCompleto}"
+                                   FontAttributes="Bold"
+                                   FontSize="16"
+                                   TextColor="#6c63ff"/>
+                            <Label Text="{Binding Ciudad}"
+                                   FontSize="13"
+                                   TextColor="White"/>
+                        </StackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <!-- 📝 Formulario de cliente -->
+        <StackLayout Grid.Column="1" Grid.Row="1" Padding="20" Spacing="15">
+
+            <Entry x:Name="NombreEntry"
+                   Placeholder="Nombre"
+                   BackgroundColor="#2e2e3e"
+                   TextColor="White"
+                   PlaceholderColor="#aaa"
+                   FontSize="14"
+                   HeightRequest="45"/>
+
+            <Entry x:Name="ApellidosEntry"
+                   Placeholder="Apellidos"
+                   BackgroundColor="#2e2e3e"
+                   TextColor="White"
+                   PlaceholderColor="#aaa"
+                   FontSize="14"
+                   HeightRequest="45"/>
+
+            <Entry x:Name="CiudadEntry"
+                   Placeholder="Ciudad"
+                   BackgroundColor="#2e2e3e"
+                   TextColor="White"
+                   PlaceholderColor="#aaa"
+                   FontSize="14"
+                   HeightRequest="45"/>
+
+            <Entry x:Name="CorreoEntry"
+                   Placeholder="Correo Electrónico"
+                   BackgroundColor="#2e2e3e"
+                   TextColor="White"
+                   PlaceholderColor="#aaa"
+                   FontSize="14"
+                   HeightRequest="45"/>
+
+            <Editor x:Name="ComentariosEditor"
+                    Placeholder="Comentarios"
+                    BackgroundColor="#2e2e3e"
+                    TextColor="White"
+                    PlaceholderColor="#aaa"
+                    FontSize="14"
+                    AutoSize="TextChanges"
+                    HeightRequest="80"/>
+
+            <HorizontalStackLayout Spacing="10" VerticalOptions="Center">
+                <Label Text="VIP"
+                       FontSize="14"
+                       TextColor="White"
+                       VerticalOptions="Center"/>
+                <Switch x:Name="VipSwitch"
+                        OnColor="#6c63ff"/>
+            </HorizontalStackLayout>
+
+        </StackLayout>
+    </Grid>
+</ContentPage>
